@@ -1,0 +1,11 @@
+{
+  "model": "LLaDA-V-8B",
+  "dataset": "MMVP",
+  "expected_samples": 300,
+  "predicted": 300,
+  "scored": 300,
+  "missing": 0,
+  "metric": "pairwise_accuracy_pct",
+  "value": 45.333333333333336,
+  "complete": true
+}

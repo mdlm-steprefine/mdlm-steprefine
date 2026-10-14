@@ -1,0 +1,11 @@
+{
+  "model": "LLaDA-V-8B",
+  "dataset": "VStar",
+  "expected_samples": 191,
+  "predicted": 191,
+  "scored": 191,
+  "missing": 0,
+  "metric": "accuracy_pct",
+  "value": 58.638743455497384,
+  "complete": true
+}

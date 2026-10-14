@@ -1,0 +1,20 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+build/
+dist/
+outputs/
+checkpoints/
+.env
+*.local.*
+
+# Local experiments, model weights, and archives
+results_*/
+logs/
+models/
+.cache/
+*.zip
+*.safetensors
+*.sqlite
+*.sqlite-*

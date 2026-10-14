@@ -1,0 +1,11 @@
+{
+  "model": "LLaDA-V-8B",
+  "dataset": "MMK12-Bio",
+  "expected_samples": 500,
+  "predicted": 500,
+  "scored": 500,
+  "missing": 0,
+  "metric": "accuracy_pct",
+  "value": 41.4,
+  "complete": true
+}

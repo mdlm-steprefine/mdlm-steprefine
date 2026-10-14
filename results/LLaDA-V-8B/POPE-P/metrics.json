@@ -1,0 +1,11 @@
+{
+  "model": "LLaDA-V-8B",
+  "dataset": "POPE-P",
+  "expected_samples": 3000,
+  "predicted": 3000,
+  "scored": 3000,
+  "missing": 0,
+  "metric": "accuracy_pct",
+  "value": 88.7,
+  "complete": true
+}

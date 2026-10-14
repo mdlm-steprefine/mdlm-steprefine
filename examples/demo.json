@@ -1,0 +1,32 @@
+[
+  {
+    "id": "angle",
+    "image": "images/angle.png",
+    "question": "Please directly answer the question and provide the correct option letter, e.g., A, B, C, D.\nQuestion: As shown in the figure, if angle 1 + angle F = 70.0, then the degree of angle 2 is ()\nChoices:\nA:20°\nB:25°\nC:30°\nD:40°",
+    "answer": "A"
+  },
+  {
+    "id": "rotation",
+    "image": "images/rotation.png",
+    "question": "Please directly answer the question and provide the correct option letter, e.g., A, B, C, D.\nQuestion: As shown in the figure, angle 1 = 70.0. If the line b is parallel to the line a, the line b can be rotated () clockwise around the point A \nChoices:\nA:70°\nB:50°\nC:30°\nD:20°",
+    "answer": "D"
+  },
+  {
+    "id": "classify",
+    "image": "images/classify.png",
+    "question": "Divide the following six figures into two categories, ensuring that each category of figures has its own common characteristics or patterns. The correctly classified option is:\n\nA: ①③④, ②⑤⑥  \nB: ①③⑥, ②④⑤  \nC: ①④⑤, ②③⑥  \nD: ①⑤⑥, ②③④",
+    "answer": "A"
+  },
+  {
+    "id": "sports_ball",
+    "image": "images/sports_ball.jpg",
+    "question": "Is there a sports ball in the image?",
+    "answer": "yes"
+  },
+  {
+    "id": "traffic_light",
+    "image": "images/traffic_light.jpg",
+    "question": "Is there a traffic light in the image?",
+    "answer": "yes"
+  }
+]

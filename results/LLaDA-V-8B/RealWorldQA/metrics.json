@@ -1,0 +1,11 @@
+{
+  "model": "LLaDA-V-8B",
+  "dataset": "RealWorldQA",
+  "expected_samples": 765,
+  "predicted": 765,
+  "scored": 765,
+  "missing": 0,
+  "metric": "accuracy_pct",
+  "value": 63.13725490196079,
+  "complete": true
+}

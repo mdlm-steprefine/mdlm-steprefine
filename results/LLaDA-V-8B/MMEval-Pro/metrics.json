@@ -1,0 +1,11 @@
+{
+  "model": "LLaDA-V-8B",
+  "dataset": "MMEval-Pro",
+  "expected_samples": 6414,
+  "predicted": 6414,
+  "scored": 6414,
+  "missing": 0,
+  "metric": "accuracy_pct",
+  "value": 71.6089803554724,
+  "complete": true
+}

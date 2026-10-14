@@ -1,0 +1,11 @@
+{
+  "model": "LLaDA-V-8B",
+  "dataset": "MathVerse",
+  "expected_samples": 3940,
+  "predicted": 3940,
+  "scored": 3940,
+  "missing": 0,
+  "metric": "accuracy_pct",
+  "value": 35.32994923857868,
+  "complete": true
+}

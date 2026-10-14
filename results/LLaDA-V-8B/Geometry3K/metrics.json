@@ -1,0 +1,11 @@
+{
+  "model": "LLaDA-V-8B",
+  "dataset": "Geometry3K",
+  "expected_samples": 601,
+  "predicted": 601,
+  "scored": 601,
+  "missing": 0,
+  "metric": "accuracy_pct",
+  "value": 26.289517470881865,
+  "complete": true
+}

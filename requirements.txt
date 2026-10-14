@@ -1,0 +1,27 @@
+# Install torch==2.7.1 and torchvision==0.22.1 for your CUDA version first (see README).
+torch==2.7.1
+torchvision==0.22.1
+transformers==4.55.0
+accelerate==1.4.0
+tokenizers==0.21.4
+safetensors==0.5.3
+sentencepiece==0.2.0
+huggingface-hub==0.36.2
+numpy==2.2.3
+Pillow==11.1.0
+einops==0.8.1
+peft==0.17.1
+sympy==1.14.0
+antlr4-python3-runtime==4.11.0
+PyYAML==6.0.3
+requests
+# LLaDA-o
+opencv-python-headless==4.13.0.92
+# Dream-VL
+qwen-vl-utils==0.0.10
+# LaViDa
+deepspeed==0.19.7
+einops-exts==0.0.4
+timm==1.0.30
+open-clip-torch==3.3.0
+scipy==1.17.1

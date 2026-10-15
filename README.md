@@ -14,7 +14,7 @@
 
 ## 🔥 Latest Updates
 
-- **[2026/10]** The code and datasets have been released.
+- **[2026/10]** The code and results have been released.
 - **[2026/09]** 🎉 StepRefine was accepted to **NeurIPS 2026**!
 
 ## 🎯 Overview

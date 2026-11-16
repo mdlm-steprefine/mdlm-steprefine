@@ -5,6 +5,7 @@
 ### Rethinking in Spikes: Mitigating Hallucinations in MDLMs with Step-Aware Decoding
 
 [![NeurIPS 2026](https://img.shields.io/badge/NeurIPS-2026-blue?style=flat)](#news)
+[![arXiv](https://img.shields.io/badge/arXiv-2603.13366-b31b1b.svg)](https://arxiv.org/pdf/2611.12901)
 [![License MIT](https://img.shields.io/badge/License-MIT-green?style=flat)](LICENSE)
 [![Project Page](https://img.shields.io/badge/Project-Page-181717?style=flat)](https://mdlm-steprefine.github.io/)
 
